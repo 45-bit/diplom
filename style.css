@@ -1,0 +1,18 @@
+@import url('https://fonts.googleapis.com/css2?family=Iosevka+Charon+Mono:wght@400;700&display=swap');
+
+body{
+font-family: Arial;
+background-color: #f0f0f0;
+text-align: center;
+}
+
+h1{
+color: rgb(51, 0, 139);
+text-align: left
+}
+a{
+color: rgb(51, 0, 139);
+}
+p{
+color: rgb(51, 0, 139) 
+}
